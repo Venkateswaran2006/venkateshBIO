@@ -1,0 +1,12 @@
+body{
+    background-image: url("back.jpg");
+
+}
+.image{
+    border-radius: 100px;
+    transition-duration: 2s;
+    
+}
+.image:hover{
+    transform: rotateY(360deg);
+}
